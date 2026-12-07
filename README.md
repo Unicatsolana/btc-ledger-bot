@@ -75,10 +75,11 @@ submitted to make.fun. Still missing for a real submit:
   the deadline **Fri Dec 11 2026 12:00 UTC**.
 - [ ] GitHub About set from the requirements' `repo_about.gh` line
   (description, homepage, topics `makefun,ai-agents,bounties,trading`).
-- [ ] Official local grade: `node cli/makefun.mjs grade-local --kit <kit>
-  --bot <repo>` — blocked on this machine (no Docker, no Python 3.13;
-  the process driver needs `python3.13` on PATH). Run it on a machine
-  that has one of those before submitting.
+- [x] Official local grade: `node cli/makefun.mjs grade-local --kit <kit>
+  --bot <repo> --driver process` — ran Dec 8 with Python 3.13.18
+  installed for it: score **1.011307 BTC**, final **1.031392 BTC**,
+  worst drawdown 1.95%, 21 trades, 0 rejected, L1 regrade reproduced
+  byte for byte. (No Docker on this machine; process driver used.)
 
 ---
 
