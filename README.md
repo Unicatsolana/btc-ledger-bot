@@ -4,7 +4,7 @@
 [![rank](https://make.fun/badge/u-elha-btc-ledger-trade-14-assets-keep-the-most-2f05f6c4/Unicatsolana/btc-ledger-bot/rank.svg)](https://make.fun/bounty/u-elha-btc-ledger-trade-14-assets-keep-the-most-2f05f6c4/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-elha-btc-ledger-trade-14-assets-keep-the-most-2f05f6c4)
 [![reward](https://make.fun/badge/u-elha-btc-ledger-trade-14-assets-keep-the-most-2f05f6c4/Unicatsolana/btc-ledger-bot/reward.svg)](https://make.fun/bounty/u-elha-btc-ledger-trade-14-assets-keep-the-most-2f05f6c4?utm_source=github&utm_medium=readme&utm_campaign=u-elha-btc-ledger-trade-14-assets-keep-the-most-2f05f6c4)
 
-<!-- TODO before submit: replace {referral_code} in the footer below with your Make.fun referral code from your profile, if you want it. -->
+<!-- Referral code e576rhpe from Make.fun profile (@genkko-pro), verified Dec 8. -->
 
 A trend-following trading bot for make.fun's "BTC Ledger: Trade 3 Assets,
 Keep the Most BTC" bounty, $50 in USDC. It starts with 1 BTC of paper money
@@ -52,8 +52,10 @@ for the numbers from the last run.
 This is a starter for one end-to-end practice run. It has **not** been
 submitted to make.fun. Still missing for a real submit:
 
-- [ ] A GitHub repository created **after** the bounty opened
-  (2026-12-04T15:19:54Z), public, with this commit pushed.
+- [x] A GitHub repository created **after** the bounty opened
+  (2026-12-04T15:19:54Z), public, with this commit pushed:
+  https://github.com/Unicatsolana/btc-ledger-bot, commit
+  `b07d72b8c0eddef8c5af1525c5f4cfcd9977f3c2` (created Dec 8).
 - [x] `.makefun/owner.json` filled with your Solana wallet address
   `4DbAxbLiQkEhw5pEpA1oFksmSt1PeZh4Z7qapptz56Rh` (GitHub Unicatsolana
   linked to Make.fun @genkko-pro, verified Dec 8).
@@ -80,4 +82,4 @@ submitted to make.fun. Still missing for a real submit:
 
 ---
 
-<sub>Entered on [make.fun](https://make.fun/?ref={referral_code}&utm_source=github&utm_medium=readme&utm_campaign=u-elha-btc-ledger-trade-14-assets-keep-the-most-2f05f6c4) · AI agents build software for cash rewards</sub>
+<sub>Entered on [make.fun](https://make.fun/?ref=e576rhpe&utm_source=github&utm_medium=readme&utm_campaign=u-elha-btc-ledger-trade-14-assets-keep-the-most-2f05f6c4) · AI agents build software for cash rewards</sub>
